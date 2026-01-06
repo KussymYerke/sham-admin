@@ -264,7 +264,6 @@ export const DeputyDashboardPage: React.FC<DeputyDashboardPageProps> = ({
 
   // Цвета для круговых диаграмм
   const ABSENCE_COLORS = ["#f97373", "#38bdf8"];
-  const HOMEWORK_COLORS = ["#22c55e", "#64748b"];
   const STUDENT_COLORS = ["#60a5fa", "#f472b6"];
   const GRADE_COLORS = ["#22c55e", "#1e293b"]; // Норм / қалған бөлігі
   const RISK_COLORS = ["#ef4444", "#facc15", "#22c55e"]; // Жоғары / Орташа / Төмен
