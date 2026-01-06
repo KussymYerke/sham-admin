@@ -1,0 +1,272 @@
+// src/data/teachersRaw.ts
+
+export type TeacherRaw = {
+  id: number;
+  fullName: string;
+  iin: string;
+  birthDate: string;
+  nationality: string;
+  email: string;
+  phones: string;
+  mainSubjects?: string[];
+  mainLanguages?: string[];
+  education: string;
+  specialty: string; // Мамандығы
+  category: string; // Санаты
+  attestationYear: string; // Аттестациядан өткен уақыты
+  teachingLanguages?: string; // Оқыту тілі
+  totalExperience: string; // Жалпы пед. еңбек өтілі (как в таблице)
+  subjectCompetence?: string; // Пәндік құзыреттілік
+  courses: string; // Т/б курстар
+  sorCourses: string; // БЖБ, ТЖБ курстары
+  degree: string; // Ғылыми дәрежесі
+  classAssignments?: {
+    className: string;
+    subject: string;
+    hoursPerWeek?: number;
+  }[];
+};
+
+export const TEACHERS_RAW: TeacherRaw[] = [
+  {
+    id: 1,
+    fullName: "Азирбай Нурила Мырзақасқызы",
+    iin: "040727601374",
+    birthDate: "27.07.2004",
+    nationality: "қазақ",
+    email: "azirbaynurila@gmail.com",
+    phones: "87773559065",
+    education: "ҚазҰПУ, 2025 жыл",
+    specialty: "тарих",
+    category: "-",
+    attestationYear: "-",
+    teachingLanguages: "қазақ / орыс",
+    totalExperience: "-",
+    subjectCompetence: "",
+    courses: "жоқ",
+    sorCourses: "жоқ",
+    degree: "",
+  },
+  {
+    id: 2,
+    fullName: "Бақытжанқызы Нұрайым",
+    iin: "031228600601",
+    birthDate: "28.12.2003",
+    nationality: "қазақ",
+    email: "03nuraiym@mail.ru",
+    phones: "",
+    education: "ҚазҰПУ, 2021–2025",
+    specialty: "география",
+    category: "-",
+    attestationYear: "-",
+    teachingLanguages: "қазақ / орыс",
+    totalExperience: "-",
+    subjectCompetence: "",
+    courses: `«НЗМ» ДББҰ ПШО ұйымдастырған «Жас педагог мектебі: жетістікке қадам» бағдарламасы бойынша 80 академиялық сағат көлемінде біліктілікті арттыру курсы (Алматы қ., 2022 ж. 4–15 сәуір)`,
+    sorCourses: "жоқ",
+    degree: "",
+  },
+  {
+    id: 3,
+    fullName: "Жұмабай Бекзат Берікұлы",
+    iin: "031024501083",
+    birthDate: "24.10.2003",
+    nationality: "қазақ",
+    email: "bekzatzhumabaev10@gmail.com",
+    phones: "87079723902",
+    education: "Тараз Университеті, 2021–2025",
+    specialty: "физика",
+    category: "-",
+    attestationYear: "-",
+    teachingLanguages: "қазақ / орыс / ағылшын",
+    totalExperience: "-",
+    subjectCompetence: "",
+    courses: "Жоқ",
+    sorCourses: "жоқ",
+    degree: "",
+  },
+  {
+    id: 4,
+    fullName: "Имамусенова Асал Абилкосим кизи",
+    iin: "000819601496",
+    birthDate: "19.08.2000",
+    nationality: "қазақ",
+    email: "assal.imamussenova@gmail.com",
+    phones: "87074709279",
+    education: "Әл-Фараби ат. ҚазҰУ, 2017–2021",
+    specialty: "химия",
+    category: "-",
+    attestationYear: "-",
+    teachingLanguages: "қазақ / ағылшын",
+    totalExperience: "-",
+    subjectCompetence: "",
+    courses: "Жоқ",
+    sorCourses: "жоқ",
+    degree: "магистр",
+  },
+  {
+    id: 5,
+    fullName: "Исатаев Даниял Темиржанович",
+    iin: "030822551081",
+    birthDate: "22.08.2003",
+    nationality: "қазақ",
+    email: "daniyal.issaa@gmail.com",
+    phones: "77058726641",
+    education: "БҚУ, 2020–2024",
+    specialty: "Екі шет тілі",
+    category: "-",
+    attestationYear: "-",
+    teachingLanguages: "орыс",
+    totalExperience: "-",
+    subjectCompetence: "",
+    courses: "Жоқ",
+    sorCourses: "жоқ",
+    degree: "",
+  },
+  {
+    id: 6,
+    fullName: "Исмаилов Байжан Орунбасарович",
+    iin: "020205550067",
+    birthDate: "05.02.2002",
+    nationality: "қазақ",
+    email: "bayzhan1993@gmail.com",
+    phones: "17", // тут в таблице было просто "17" — если захочешь, поправим на реальный номер
+    education: "SDU, 2019–2023",
+    specialty: "Екі шет тілі",
+    category: "-",
+    attestationYear: "-",
+    teachingLanguages: "ағылшын тілі",
+    totalExperience: "-",
+    subjectCompetence: "",
+    courses: `«НЗМ» ДББҰ ПШО ұйымдастырған «Жас педагог мектебі: жетістікке қадам» бағдарламасы бойынша 80 академиялық сағат көлемінде біліктілікті арттыру курсы (Алматы қ., 2025 ж. 29 қыркүйек – 10 қазан)`,
+    sorCourses: "-",
+    degree: "-",
+  },
+  {
+    id: 7,
+    fullName: "Құсым Еркебұлан Асылбекұлы",
+    iin: "031125501188",
+    birthDate: "25.11.2003",
+    nationality: "қазақ",
+    email: "kusumerkebulan@gmail.com",
+    phones: "87055766163",
+    education: "КБТУ 2021–2025",
+    specialty: "Информатика / IT",
+    category: "-",
+    attestationYear: "-",
+    mainLanguages: ["Қазақ", "Орыс", "Ағылшын"],
+    mainSubjects: ["Информатика", "Робототехника"],
+    totalExperience: "1 жыл",
+    degree: "-",
+    courses: "-",
+    sorCourses: "-",
+
+    // 📈 График успеваемости
+
+    // 🧑‍🏫 Привязка к классам
+    classAssignments: [
+      { className: "7A", subject: "Информатика", hoursPerWeek: 2 },
+      { className: "8A", subject: "Информатика", hoursPerWeek: 2 },
+      { className: "9A", subject: "Информатика", hoursPerWeek: 3 },
+    ],
+  },
+
+  {
+    id: 8,
+    fullName: "Мәсуадин Арайлым Тұрғанбайқызы",
+    iin: "000712650978",
+    birthDate: "12.07.2000",
+    nationality: "қазақ",
+    email: "arailym.masuadin@gmail.com",
+    phones: "87711872953",
+    education: "SDU, 2018–2022",
+    specialty: "химия, биология",
+    category: "-",
+    attestationYear: "-",
+    teachingLanguages: "қазақ / орыс / ағылшын",
+    totalExperience: "3 жыл",
+    subjectCompetence: "",
+    courses: `«НЗМ» ДББҰ ПШО ұйымдастырған «Жас педагог мектебі: жетістікке қадам» бағдарламасы бойынша 80 академиялық сағат көлемінде біліктілікті арттыру курсы (Алматы қ., 2022 ж. 4–15 сәуір)`,
+    sorCourses: "жоқ",
+    degree: "магистр",
+  },
+  {
+    id: 9,
+    fullName: "Реджепбайқызы Назерке",
+    iin: "040427600741",
+    birthDate: "27.04.2004",
+    nationality: "қазақ",
+    email: "redzhepbaikyzy@gmail.com",
+    phones: "87004878499",
+    education: "SDU, 2021–2025",
+    specialty: "математика",
+    category: "-",
+    attestationYear: "-",
+    teachingLanguages: "қазақ / орыс / ағылшын",
+    totalExperience: "-",
+    subjectCompetence: "",
+    courses: "Жоқ",
+    sorCourses: "жоқ",
+    degree: "",
+  },
+  {
+    id: 10,
+    fullName: "Сулейменова Асель Оразалиевна",
+    iin: "951016401100",
+    birthDate: "16.10.1995",
+    nationality: "қазақ",
+    email: "asel.kta@gmail.com",
+    phones: "877502764450",
+    education:
+      "І.Жансүгіров ат. ЖМУ, 2013–2017 · қазақ тілі мен әдебиеті пәні мұғалімі",
+    specialty: "қазақ тілі мен әдебиеті",
+    category: "педагог-сарапшы",
+    attestationYear: "24.12.2021",
+    teachingLanguages: "қазақ / орыс",
+    totalExperience: "8 жыл",
+    subjectCompetence: "",
+    courses: `2022 ж. Өрлеу (Алматы) «Қазақ тілі, Қазақ әдебиеті пәні мұғалімдерінің құзыреттілігін арттыру» курсы;
+2023 ж. ӨРЛЕУ «Білім берудегі менеджмент»;
+2024 ж. Институт переподготовки и повышения квалификации «Әдістемелік портфель» курсы`,
+    sorCourses: `2019 ж. ПШО Талдықорған қ. «БЖБ, ТЖБ құрастыру» курсы`,
+    degree: "",
+  },
+  {
+    id: 11,
+    fullName: "Шегебай Назерке Болатбекқызы",
+    iin: "950809400268",
+    birthDate: "09.08.1995",
+    nationality: "қазақ",
+    email: "nazik_favourite@mail.ru",
+    phones: "87768682003",
+    education: "ҚазҰПУ, 2013–2017",
+    specialty: "қазақ тілі мен әдебиеті",
+    category: "педагог-модератор",
+    attestationYear: "01.09.2023",
+    teachingLanguages: "қазақ / орыс",
+    totalExperience: "7 жыл",
+    subjectCompetence: "",
+    courses: `«НЗМ» ДББҰ ПШО ұйымдастырған «Педагогтердің пәндік құзіреттілігін дамыту: қазақ тілі мен әдебиетін оқытудың тиімді тәжірибесі» бойынша 80 академиялық сағат көлемінде біліктілікті арттыру курсы (Алматы қ., 2025 ж. 07 наурыз)`,
+    sorCourses: "жоқ",
+    degree: "магистр",
+  },
+  {
+    id: 12,
+    fullName: "Жеткен Қарақат Арманқызы",
+    iin: "050829600491",
+    birthDate: "29.08.2005",
+    nationality: "қазақ",
+    email: "zhetkenova05@gmail.com",
+    phones: "87002723056",
+    education: "ҚазҰПУ, 2022–2026",
+    specialty: "орыс тілі және әдебиеті",
+    category: "-",
+    attestationYear: "-",
+    teachingLanguages: "қазақ / орыс",
+    totalExperience: "-",
+    subjectCompetence: "",
+    courses: "-",
+    sorCourses: "жоқ",
+    degree: "жоқ",
+  },
+];
